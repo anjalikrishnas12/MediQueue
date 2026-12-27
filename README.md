@@ -332,4 +332,5 @@ No deployment secrets are included yet. To extend this pipeline for deployment t
 - **PowerShell blocks `npm`**: Use `npm.cmd` instead of `npm`, or adjust your local PowerShell execution policy.
 - **Docker port already in use (`5000`, `5173`, or `27017`)**: Stop conflicting local services or change the host port mappings in `docker-compose.yml`.
 #   M e d i Q u e u e  
+ #   M e d i Q u e u e  
  
